@@ -1,0 +1,1 @@
+# Test package for Luosimao SMS SDK
